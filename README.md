@@ -81,14 +81,6 @@ Create `.env` in the project root with at least:
 
 ```env
 GEMINI_API_KEY=YOUR_API_KEY_HERE
-
-# Optional (defaults shown)
-EMBED_MODEL=text-embedding-004
-GENERATE_MODEL=gemini-1.5-flash
-TOP_K=8
-THRESHOLD=0.60
-HYBRID_ALPHA=0.65
-USE_SPELLCHECK=0
 ```
 
 > **Note:** The code automatically normalizes Gemini model ids to include the `models/` prefix, so both `text-embedding-004` and `models/text-embedding-004` work.
