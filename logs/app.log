@@ -1,0 +1,227 @@
+2025-09-21 02:50:10 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:53 - Gemini client configured.
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:190 - Launching FAQ Bot UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:124 - Loaded base CSV: rows=50
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:69 - [Startup] Base CSV detected (rows=50). Building initial index…
+2025-09-21 02:59:52 | INFO | AskMe-FAQ-Bot:231 - [Indexing] Starting embeddings for 50 questions…
+2025-09-21 03:00:37 | INFO | AskMe-FAQ-Bot:233 - [Indexing] Embeddings complete. vecs.shape=(50, 768)
+2025-09-21 03:00:37 | INFO | AskMe-FAQ-Bot:235 - [Indexing] Normalizing vectors (L2)…
+2025-09-21 03:00:37 | INFO | AskMe-FAQ-Bot:238 - [Indexing] Building FAISS (IndexFlatIP)…
+2025-09-21 03:00:37 | INFO | AskMe-FAQ-Bot:242 - [Indexing] Writing index + metadata to disk…
+2025-09-21 03:00:37 | INFO | AskMe-FAQ-Bot:247 - [Indexing] Done. FAISS d=768, items=50 -> .faiss\index_f391b618.bin, .faiss\meta_f391b618.parquet
+2025-09-21 03:00:57 | INFO | AskMe-FAQ-Bot:91 - Chat query received: 'what is cvv2'
+2025-09-21 03:00:57 | INFO | AskMe-FAQ-Bot:264 - Loaded FAISS: d=768, items=50
+2025-09-21 03:00:57 | INFO | AskMe-FAQ-Bot:326 - Semantic top sims: 0.701, 0.467, 0.456
+2025-09-21 03:00:57 | INFO | AskMe-FAQ-Bot:403 - Hybrid top => combined=0.456 (semantic=0.701, lexical=0.000)
+2025-09-21 03:00:57 | INFO | AskMe-FAQ-Bot:424 - Fallback appended -> fallback.csv
+2025-09-21 03:00:58 | INFO | AskMe-FAQ-Bot:93 - Chat answer produced (len=121 chars)
+2025-09-21 03:00:58 | INFO | AskMe-FAQ-Bot:97 - Chat turn latency: 1952.9 ms
+2025-09-21 03:01:18 | INFO | AskMe-FAQ-Bot:91 - Chat query received: 'what is machine learning'
+2025-09-21 03:01:18 | INFO | AskMe-FAQ-Bot:264 - Loaded FAISS: d=768, items=50
+2025-09-21 03:01:18 | INFO | AskMe-FAQ-Bot:326 - Semantic top sims: 0.387, 0.331, 0.316
+2025-09-21 03:01:18 | INFO | AskMe-FAQ-Bot:403 - Hybrid top => combined=0.394 (semantic=0.387, lexical=0.407)
+2025-09-21 03:01:18 | INFO | AskMe-FAQ-Bot:424 - Fallback appended -> fallback.csv
+2025-09-21 03:01:20 | INFO | AskMe-FAQ-Bot:93 - Chat answer produced (len=141 chars)
+2025-09-21 03:01:20 | INFO | AskMe-FAQ-Bot:97 - Chat turn latency: 2013.1 ms
+2025-09-21 03:01:33 | INFO | AskMe-FAQ-Bot:116 - [Train] Request received. Mode='Train New (ignore base)'
+2025-09-21 03:01:33 | INFO | AskMe-FAQ-Bot:130 - [Train] CSV loaded: rows=102, cols=3 (ds_faq.csv)
+2025-09-21 03:01:33 | INFO | AskMe-FAQ-Bot:152 - [Train] Replacing base + rebuilding index…
+2025-09-21 03:01:33 | INFO | AskMe-FAQ-Bot:135 - Base CSV saved -> basic_faq.csv (rows=102)
+2025-09-21 03:01:33 | INFO | AskMe-FAQ-Bot:231 - [Indexing] Starting embeddings for 102 questions…
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:233 - [Indexing] Embeddings complete. vecs.shape=(102, 768)
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:235 - [Indexing] Normalizing vectors (L2)…
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:238 - [Indexing] Building FAISS (IndexFlatIP)…
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:242 - [Indexing] Writing index + metadata to disk…
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:247 - [Indexing] Done. FAISS d=768, items=102 -> .faiss\index_f391b618.bin, .faiss\meta_f391b618.parquet
+2025-09-21 03:02:34 | INFO | AskMe-FAQ-Bot:158 - [Train] Completed successfully in 61543.3 ms.
+2025-09-21 03:04:57 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:53 - Gemini client configured.
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:124 - Loaded base CSV: rows=102
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:149 - [Startup] Base CSV detected (rows=102). Building initial index…
+2025-09-21 03:05:23 | INFO | AskMe-FAQ-Bot:231 - [Indexing] Starting embeddings for 102 questions…
+2025-09-21 03:05:23 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 1 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:24 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 2 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:24 | INFO | AskMe-FAQ-Bot:124 - Loaded base CSV: rows=102
+2025-09-21 03:05:24 | INFO | AskMe-FAQ-Bot:149 - [Startup] Base CSV detected (rows=102). Building initial index…
+2025-09-21 03:05:24 | INFO | AskMe-FAQ-Bot:231 - [Indexing] Starting embeddings for 102 questions…
+2025-09-21 03:05:24 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 1 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:25 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 2 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:25 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 3 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:26 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 3 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:26 | ERROR | AskMe-FAQ-Bot:158 - Startup indexing/load failed: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+Traceback (most recent call last):
+  File "W:\Extra Project\AskMe-FAQ-Bot\streamlit_app.py", line 152, in ensure_index_on_start
+    build_index_from_df(base)
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 232, in build_index_from_df
+    vecs = embed_texts(df["question"].astype(str).tolist(), task_type="retrieval_document", show_progress=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in embed_texts
+    vecs = [_embed_one(t, task_type) for t in iterator]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in <listcomp>
+    vecs = [_embed_one(t, task_type) for t in iterator]
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 170, in _embed_one
+    raise RuntimeError(f"Embedding failed after retries: {last_err}")
+RuntimeError: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:05:27 | ERROR | AskMe-FAQ-Bot:158 - Startup indexing/load failed: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+Traceback (most recent call last):
+  File "W:\Extra Project\AskMe-FAQ-Bot\streamlit_app.py", line 152, in ensure_index_on_start
+    build_index_from_df(base)
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 232, in build_index_from_df
+    vecs = embed_texts(df["question"].astype(str).tolist(), task_type="retrieval_document", show_progress=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in embed_texts
+    vecs = [_embed_one(t, task_type) for t in iterator]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in <listcomp>
+    vecs = [_embed_one(t, task_type) for t in iterator]
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 170, in _embed_one
+    raise RuntimeError(f"Embedding failed after retries: {last_err}")
+RuntimeError: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:07:38 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:07:41 | INFO | AskMe-FAQ-Bot:53 - Gemini client configured.
+2025-09-21 03:07:41 | INFO | AskMe-FAQ-Bot:260 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:07:41 | INFO | AskMe-FAQ-Bot:124 - Loaded base CSV: rows=102
+2025-09-21 03:07:41 | INFO | AskMe-FAQ-Bot:65 - [Startup] Base CSV detected (rows=102). Building initial index…
+2025-09-21 03:07:41 | INFO | AskMe-FAQ-Bot:231 - [Indexing] Starting embeddings for 102 questions…
+2025-09-21 03:07:41 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 1 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:07:42 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 2 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:07:43 | WARNING | AskMe-FAQ-Bot:168 - Embed attempt 3 failed: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:07:44 | ERROR | AskMe-FAQ-Bot:74 - Startup indexing/load failed: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+Traceback (most recent call last):
+  File "W:\Extra Project\AskMe-FAQ-Bot\streamlit_app.py", line 68, in ensure_index_on_start
+    build_index_from_df(base)
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 232, in build_index_from_df
+    vecs = embed_texts(df["question"].astype(str).tolist(), task_type="retrieval_document", show_progress=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in embed_texts
+    vecs = [_embed_one(t, task_type) for t in iterator]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 187, in <listcomp>
+    vecs = [_embed_one(t, task_type) for t in iterator]
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "W:\Extra Project\AskMe-FAQ-Bot\utility.py", line 170, in _embed_one
+    raise RuntimeError(f"Embedding failed after retries: {last_err}")
+RuntimeError: Embedding failed after retries: Invalid model name: 'text-embedding-004'. Model names should start with 'models/' or 'tunedModels/'.
+2025-09-21 03:15:16 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:74 - Gemini client configured.
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:76 - Using models => embed=models/text-embedding-004 | generate=models/gemini-1.5-flash
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:151 - Loaded base CSV: rows=102
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:64 - [Startup] Base CSV detected (rows=102). Building initial index…
+2025-09-21 03:15:19 | INFO | AskMe-FAQ-Bot:258 - [Indexing] Starting embeddings for 102 questions…
+2025-09-21 03:16:48 | INFO | AskMe-FAQ-Bot:260 - [Indexing] Embeddings complete. vecs.shape=(102, 768)
+2025-09-21 03:16:48 | INFO | AskMe-FAQ-Bot:262 - [Indexing] Normalizing vectors (L2)…
+2025-09-21 03:16:48 | INFO | AskMe-FAQ-Bot:265 - [Indexing] Building FAISS (IndexFlatIP)…
+2025-09-21 03:16:48 | INFO | AskMe-FAQ-Bot:269 - [Indexing] Writing index + metadata to disk…
+2025-09-21 03:16:49 | INFO | AskMe-FAQ-Bot:274 - [Indexing] Done. FAISS d=768, items=102 -> .faiss\index_f391b618.bin, .faiss\meta_f391b618.parquet
+2025-09-21 03:16:58 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:16:58 | INFO | AskMe-FAQ-Bot:157 - Chat query received: 'what is cvv2'
+2025-09-21 03:16:59 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=102
+2025-09-21 03:16:59 | INFO | AskMe-FAQ-Bot:353 - Semantic top sims: 0.510, 0.464, 0.454
+2025-09-21 03:16:59 | INFO | AskMe-FAQ-Bot:430 - Hybrid top => combined=0.331 (semantic=0.510, lexical=0.000)
+2025-09-21 03:16:59 | INFO | AskMe-FAQ-Bot:451 - Fallback appended -> fallback.csv
+2025-09-21 03:17:04 | INFO | AskMe-FAQ-Bot:159 - Chat answer produced (len=108 chars)
+2025-09-21 03:17:04 | INFO | AskMe-FAQ-Bot:164 - Chat turn latency: 6591.5 ms
+2025-09-21 03:17:15 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:17:15 | INFO | AskMe-FAQ-Bot:157 - Chat query received: 'what is machine learning'
+2025-09-21 03:17:16 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=102
+2025-09-21 03:17:16 | INFO | AskMe-FAQ-Bot:353 - Semantic top sims: 0.647, 0.599, 0.561
+2025-09-21 03:17:16 | INFO | AskMe-FAQ-Bot:430 - Hybrid top => combined=0.626 (semantic=0.647, lexical=0.588)
+2025-09-21 03:17:16 | INFO | AskMe-FAQ-Bot:159 - Chat answer produced (len=238 chars)
+2025-09-21 03:17:16 | INFO | AskMe-FAQ-Bot:164 - Chat turn latency: 532.7 ms
+2025-09-21 03:17:32 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:17:36 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:17:37 | INFO | AskMe-FAQ-Bot:259 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:17:37 | INFO | AskMe-FAQ-Bot:223 - [Train] Replacing base + rebuilding index…
+2025-09-21 03:17:37 | INFO | AskMe-FAQ-Bot:162 - Base CSV saved -> basic_faq.csv (rows=50)
+2025-09-21 03:17:37 | INFO | AskMe-FAQ-Bot:258 - [Indexing] Starting embeddings for 50 questions…
+2025-09-21 03:18:03 | INFO | AskMe-FAQ-Bot:260 - [Indexing] Embeddings complete. vecs.shape=(50, 768)
+2025-09-21 03:18:03 | INFO | AskMe-FAQ-Bot:262 - [Indexing] Normalizing vectors (L2)…
+2025-09-21 03:18:03 | INFO | AskMe-FAQ-Bot:265 - [Indexing] Building FAISS (IndexFlatIP)…
+2025-09-21 03:18:03 | INFO | AskMe-FAQ-Bot:269 - [Indexing] Writing index + metadata to disk…
+2025-09-21 03:18:03 | INFO | AskMe-FAQ-Bot:274 - [Indexing] Done. FAISS d=768, items=50 -> .faiss\index_f391b618.bin, .faiss\meta_f391b618.parquet
+2025-09-21 03:22:40 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:22:42 | INFO | AskMe-FAQ-Bot:74 - Gemini client configured.
+2025-09-21 03:22:42 | INFO | AskMe-FAQ-Bot:76 - Using models => embed=models/text-embedding-004 | generate=models/gemini-1.5-flash
+2025-09-21 03:22:42 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:22:43 | INFO | AskMe-FAQ-Bot:151 - Loaded base CSV: rows=50
+2025-09-21 03:22:43 | INFO | AskMe-FAQ-Bot:82 - [Startup] Base CSV detected (rows=50). Building initial index…
+2025-09-21 03:22:43 | INFO | AskMe-FAQ-Bot:258 - [Indexing] Starting embeddings for 50 questions…
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:260 - [Indexing] Embeddings complete. vecs.shape=(50, 768)
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:262 - [Indexing] Normalizing vectors (L2)…
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:265 - [Indexing] Building FAISS (IndexFlatIP)…
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:269 - [Indexing] Writing index + metadata to disk…
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:274 - [Indexing] Done. FAISS d=768, items=50 -> .faiss\index_f391b618.bin, .faiss\meta_f391b618.parquet
+2025-09-21 03:23:29 | INFO | AskMe-FAQ-Bot:90 - [Startup] Index ready. d=768, items=50
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:223 - Chat query received: 'what is cvv2'
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:353 - Semantic top sims: 0.701, 0.467, 0.456
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:430 - Hybrid top => combined=0.456 (semantic=0.701, lexical=0.000)
+2025-09-21 03:24:04 | INFO | AskMe-FAQ-Bot:451 - Fallback appended -> fallback.csv
+2025-09-21 03:24:06 | INFO | AskMe-FAQ-Bot:225 - Chat answer produced (len=121 chars)
+2025-09-21 03:24:06 | INFO | AskMe-FAQ-Bot:230 - Chat turn latency: 2032.0 ms
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:223 - Chat query received: 'what is machine learning'
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:353 - Semantic top sims: 0.387, 0.331, 0.316
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:430 - Hybrid top => combined=0.394 (semantic=0.387, lexical=0.407)
+2025-09-21 03:24:14 | INFO | AskMe-FAQ-Bot:451 - Fallback appended -> fallback.csv
+2025-09-21 03:24:16 | INFO | AskMe-FAQ-Bot:225 - Chat answer produced (len=110 chars)
+2025-09-21 03:24:16 | INFO | AskMe-FAQ-Bot:230 - Chat turn latency: 2103.9 ms
+2025-09-21 03:24:32 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:24:32 | INFO | AskMe-FAQ-Bot:223 - Chat query received: 'where do i find the cvv2'
+2025-09-21 03:24:32 | INFO | AskMe-FAQ-Bot:501 - Exact normalized match hit.
+2025-09-21 03:24:32 | INFO | AskMe-FAQ-Bot:225 - Chat answer produced (len=142 chars)
+2025-09-21 03:24:32 | INFO | AskMe-FAQ-Bot:230 - Chat turn latency: 0.7 ms
+2025-09-21 03:24:58 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:24:58 | INFO | AskMe-FAQ-Bot:335 - [UI] Clear chat requested.
+2025-09-21 03:24:58 | INFO | AskMe-FAQ-Bot:353 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:27:40 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:74 - Gemini client configured.
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:76 - Using models => embed=models/text-embedding-004 | generate=models/gemini-1.5-flash
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:204 - Launching FAQ Bot UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:151 - Loaded base CSV: rows=50
+2025-09-21 03:27:41 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:27:52 | INFO | AskMe-FAQ-Bot:105 - Chat query received: 'where do i find the cvv2'
+2025-09-21 03:27:52 | INFO | AskMe-FAQ-Bot:501 - Exact normalized match hit.
+2025-09-21 03:27:52 | INFO | AskMe-FAQ-Bot:107 - Chat answer produced (len=142 chars)
+2025-09-21 03:27:52 | INFO | AskMe-FAQ-Bot:111 - Chat turn latency: 2.1 ms
+2025-09-21 03:27:56 | INFO | AskMe-FAQ-Bot:105 - Chat query received: 'what is machine learning'
+2025-09-21 03:27:58 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:27:58 | INFO | AskMe-FAQ-Bot:353 - Semantic top sims: 0.387, 0.331, 0.316
+2025-09-21 03:27:58 | INFO | AskMe-FAQ-Bot:430 - Hybrid top => combined=0.394 (semantic=0.387, lexical=0.407)
+2025-09-21 03:27:58 | INFO | AskMe-FAQ-Bot:451 - Fallback appended -> fallback.csv
+2025-09-21 03:28:00 | INFO | AskMe-FAQ-Bot:107 - Chat answer produced (len=147 chars)
+2025-09-21 03:28:00 | INFO | AskMe-FAQ-Bot:111 - Chat turn latency: 3103.9 ms
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:130 - [Train] Request received. Mode='Retrain (merge with base)'
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:144 - [Train] CSV loaded: rows=102, cols=3 (ds_faq.csv)
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:161 - [Train] Merging with base + rebuilding index…
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:151 - Loaded base CSV: rows=50
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:162 - Base CSV saved -> basic_faq.csv (rows=152)
+2025-09-21 03:28:11 | INFO | AskMe-FAQ-Bot:258 - [Indexing] Starting embeddings for 152 questions…
+2025-09-21 03:30:09 | INFO | AskMe-FAQ-Bot:65 - Logging initialized. Daily: logs\daily.log | Aggregate: logs\app.log
+2025-09-21 03:30:11 | INFO | AskMe-FAQ-Bot:74 - Gemini client configured.
+2025-09-21 03:30:11 | INFO | AskMe-FAQ-Bot:76 - Using models => embed=models/text-embedding-004 | generate=models/gemini-1.5-flash
+2025-09-21 03:30:11 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:12 | INFO | AskMe-FAQ-Bot:291 - Loaded FAISS: d=768, items=50
+2025-09-21 03:30:12 | INFO | AskMe-FAQ-Bot:84 - [Startup] Loaded existing index. d=768, items=50
+2025-09-21 03:30:21 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:21 | INFO | AskMe-FAQ-Bot:236 - Chat query received: 'where do i find the cvv2'
+2025-09-21 03:30:21 | INFO | AskMe-FAQ-Bot:501 - Exact normalized match hit.
+2025-09-21 03:30:21 | INFO | AskMe-FAQ-Bot:238 - Chat answer produced (len=142 chars)
+2025-09-21 03:30:21 | INFO | AskMe-FAQ-Bot:243 - Chat turn latency: 1.3 ms
+2025-09-21 03:30:27 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:27 | INFO | AskMe-FAQ-Bot:348 - [UI] Clear chat requested.
+2025-09-21 03:30:27 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:39 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:39 | INFO | AskMe-FAQ-Bot:159 - [UI] Index stats refresh requested.
+2025-09-21 03:30:39 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False
+2025-09-21 03:30:43 | INFO | AskMe-FAQ-Bot:366 - Launching Streamlit UI | Embed=text-embedding-004 | Generate=gemini-1.5-flash | TH=0.60 | ALPHA=0.65 | Spell=False

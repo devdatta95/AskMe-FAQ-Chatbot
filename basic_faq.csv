@@ -1,0 +1,153 @@
+question_id,question,answer
+fb3adbc6,How do I open a savings account?,"You can open a savings account online via our website/app or at any branch. Keep your PAN, Aadhaar (or valid ID), address proof, and a passport photo handy. Complete e‑KYC and an initial deposit may be required."
+c1fca080,What documents are required for KYC?,"Typically PAN, Aadhaar or another government ID, and current address proof (utility bill/rent agreement). For non-residents, passport and visa/OCI are required. Originals may be verified."
+a4c2f1ff,How long does it take to activate a new account?,Online e‑KYC accounts are usually activated within minutes to 24 hours. Branch-based KYC may take 1–2 business days after verification.
+4c2ed0ba,How can I update my address?,Update your address from Profile > Personal Details in netbanking/app or visit a branch with address proof. Some changes may require OTP/e‑sign.
+ad3ee8ee,How do I change my registered mobile number?,"Use Profile > Mobile Number in netbanking/app to initiate the change and verify with OTP. Alternatively, visit a branch with a valid ID."
+278da013,How do I change my email ID?,"Go to Profile > Contact Details in netbanking/app, enter the new email, and verify via OTP link. Changes reflect instantly after verification."
+d78399f7,Where do I find the CVV2?,CVV2 is the 3‑digit code on the back of your Visa/Mastercard (or 4‑digit code on the front for Amex). Keep it confidential and never share it.
+c38dd7e4,How do I activate my new debit card?,Activate via app/netbanking (Cards > Activate) or by making your first transaction at an ATM with PIN. Some cards auto‑activate on delivery + OTP.
+09307dd0,How do I set or change my card PIN?,Use the app/netbanking (Cards > Set/Change PIN) and authenticate with OTP. You can also change PIN at our ATMs.
+12f18675,What is the ATM withdrawal limit?,"Limits depend on card type. Typical daily cash withdrawal limit is ₹20,000–₹50,000 for standard debit cards. Check Cards > Limits in the app."
+58becb98,How do I block my lost card?,Immediately block in the app/netbanking (Cards > Block/Hotlist) or call our helpline. You can request a replacement card from the same menu.
+f81b5612,Can I get a virtual card for online payments?,Yes. Create a virtual card in the app (Cards > Virtual Card). It has a different number to reduce fraud risk and can be disabled anytime.
+6b16f1bf,How do I register for netbanking?,"Tap ‘New User’ on the login page, enter your customer ID/account details, and verify via OTP. Set your username and password to complete setup."
+e2631ba9,I forgot my netbanking password. What should I do?,"Use ‘Forgot Password’ on the login page. Verify via OTP and reset your password. If you’re locked out, wait 30 minutes or contact support."
+134456b7,What is the UPI transfer limit?,UPI transfers are typically limited to ₹1 lakh/day per bank by default. Some accounts/cards have lower limits. You can view your limit in the app.
+4f02704c,Why did my UPI transfer fail?,"Common reasons: incorrect PIN, network issues, limit exceeded, or downtime at beneficiary bank. Retrying after a few minutes often resolves it."
+c54d5f06,What are NEFT/RTGS/IMPS timings?,IMPS is 24x7. NEFT is now 24x7 (half‑hourly batches). RTGS is available 24x7 for full‑value payments except short maintenance windows.
+e439e58e,How do I add a beneficiary for fund transfer?,"Go to Transfers > Add Beneficiary, enter IFSC and account details, and confirm via OTP. Activation may take up to 30 minutes for security."
+33cbd6f8,How do I download my account statement?,"In the app/netbanking, go to Accounts > Statements, choose the period and format (PDF/Excel), then download. You can also enable e‑statements."
+211d6202,How do I enable international transactions on my card?,"Toggle International Usage under Cards > Controls in the app, then set POS/Online/ATM permissions and per‑channel limits."
+d2e4c403,How do I set spending limits on my card?,"Use Cards > Controls to set per‑transaction and daily limits for ATM, POS, and online channels. Changes apply instantly after OTP verification."
+4c7230d2,What are the charges for ATM withdrawals?,First few withdrawals at own-bank ATMs are free each month; thereafter charges may apply. Withdrawals at other-bank ATMs may have fees after free limits.
+59c56132,Are there charges for NEFT/RTGS/IMPS?,IMPS often has a small fee; NEFT is usually low-cost or free on digital channels; RTGS may be free for personal accounts. Check our latest schedule of charges.
+d823774b,Is there a minimum balance requirement?,"Yes for some account variants. If the average monthly balance falls below the threshold, a non-maintenance fee may apply. See account T&Cs."
+04fa32ea,How can I apply for a personal loan?,"Check eligibility in the app under Loans. If eligible, submit KYC/income details and accept the offer. Disbursal is usually quick after approval."
+cb93a639,How is EMI calculated?,"EMI depends on principal, interest rate, and tenure using the reducing-balance method. Our EMI calculator in the app shows exact amounts."
+b971d509,Can I prepay my loan?,Yes. You can prepay partially or fully. Prepayment charges may apply depending on the product and whether the rate is fixed or floating.
+60b8f25d,What is the current interest rate for fixed deposits?,Rates vary by tenure and may change. Please check the app or Interest Rates page for the latest FD rates.
+17d76559,How do I open a fixed deposit (FD) online?,"Go to Deposits > Open FD, select amount and tenure, choose payout/reinvestment, and confirm via OTP. FD receipt is available instantly."
+9c1ef5e7,What is the penalty for premature FD withdrawal?,A premature closure penalty and reduced interest may apply depending on tenure completed. Exact deduction is shown before confirmation.
+8945c1c1,What is a recurring deposit (RD)?,An RD lets you invest a fixed amount monthly for a chosen tenure. Interest is similar to FD. Create one in the app under Deposits > Open RD.
+22652c2b,I did not make a transaction. How do I report fraud?,Block your card immediately and call our 24x7 helpline. Raise a dispute from the app (Help > Dispute Transaction). We will investigate and update you.
+43bb01bf,Why am I not receiving OTPs?,"Ensure your number has network coverage and SMS is enabled. Check DND, storage space, and that your number is updated with the bank."
+75dc7c4f,How can I keep my account secure?,"Never share OTP/PIN/CVV/passwords. Enable two‑factor authentication, set transaction limits, and use virtual cards for online payments."
+c633a749,How do I dispute a failed or duplicate debit card transaction?,Go to Help > Card Dispute in the app and select the transaction. Provide brief details and submit. We’ll acknowledge and keep you updated.
+a9aa1433,How to recognize phishing messages?,"We never ask for OTPs, passwords, or links to update KYC via random emails/SMS. Verify senders and URLs; when in doubt, contact support."
+784da194,How do I request a cheque book?,Request from the app under Services > Cheque Book or at a branch. Delivery usually takes 3–5 working days.
+23c838ac,How do I stop a cheque payment?,Use Services > Stop Cheque in the app/netbanking. Enter cheque number(s) and confirm with OTP. Charges may apply.
+94002e0b,What is cheque clearing time?,Local cheques typically clear in 1–2 working days. Outstation cheques may take longer depending on the drawee bank.
+2d5fae1d,How can NRIs open an account (NRE/NRO)?,"Submit passport, visa/OCI, overseas address proof, and photographs. You can apply online; in‑person KYC or notarized docs may be required."
+517f5fd7,Can I receive international remittances?,"Yes. For SWIFT transfers, share your account number, SWIFT/BIC, and branch IFSC. Charges and FX rates apply."
+eb377615,What exchange rate will I get?,Rates are market‑linked and vary during the day. The rate applicable is shown on the confirmation screen before you complete the transaction.
+99f878dd,How do I get interest/tax certificates?,"Download under Services > Certificates in app/netbanking (e.g., FD interest, home loan interest, TDS)."
+e2627c97,How do I register a complaint or feedback?,"Use Help & Support in the app, email us, or visit a branch. You’ll receive a ticket number and status updates."
+aab41fde,What are branch working hours?,Most branches operate Mon–Fri 10am–4pm and Sat 10am–2pm (2nd/4th Sat closed). Hours can vary—please check Branch Locator.
+465a58ae,How do I close my account?,Please visit the home branch with a valid ID to submit an account closure request. Ensure there are no outstanding dues or holds.
+44559449,How do I enable or disable contactless payments?,Toggle NFC/Contactless under Cards > Controls in the app. Limits can be set per transaction.
+b92b7f44,Why is my account debited for SMS/email alerts?,Some accounts have nominal alert charges as per the schedule of charges. You can manage alert preferences in the app.
+ee3b74cc,How can I schedule future‑dated transfers or standing instructions?,"Go to Transfers > Schedule/Standing Instructions, set frequency and start date, and confirm via OTP."
+1cd948b6,What is the customer care number and email?,"You can reach us 24x7 at 1800‑XXXX‑XXX (toll‑free) and care@yourbank.com. For card loss, use the in‑app hotlisting option immediately."
+4b2758b2,"What is the difference between data science, machine learning, and AI?","Data science covers the end‑to‑end process of extracting insights from data. Machine learning is a subset focused on algorithms that learn patterns. AI is a broader goal of building systems that mimic intelligent behavior, often using ML."
+5f4afe56,What is the typical data science workflow?,"Define the problem, collect data, explore (EDA), clean/feature engineer, split data, select/train models, evaluate/validate, deploy, monitor, and iterate."
+c49497a2,What is EDA and why is it important?,"Exploratory Data Analysis uses statistics and visualizations to understand distributions, spot anomalies, test hypotheses, and guide feature engineering and modeling decisions."
+f8c82a5c,What is data leakage?,"When information from outside the training dataset (often from the test set or future data) is used to create the model, inflating performance metrics. Leakage breaks generalization."
+caf97d35,How do you prevent data leakage?,"Perform all preprocessing steps (scaling, imputation, encoding, feature creation) inside a pipeline fit only on training data, and keep a strict train/validation/test split by time or ID as appropriate."
+a26e1efd,"What is the difference between training, validation, and test sets?","Training is used to fit models, validation is used for model/parameter selection, and the test set provides an unbiased final performance estimate."
+5a4833f3,When should you use cross‑validation?,"Use k‑fold CV when data is limited to get a more reliable estimate than a single split. For time series, use time‑series CV (rolling/expanding windows)."
+9930fadf,What is a baseline model and why have one?,"A simple model (e.g., mean predictor, logistic regression) that sets a performance floor to beat. It helps detect issues and measure incremental value of complex methods."
+37b7e64f,How do you choose evaluation metrics?,"Pick metrics aligned to business goals and class balance: accuracy, precision/recall/F1, ROC‑AUC, PR‑AUC, log loss, RMSE/MAE/MAPE, lift, profit‑based metrics, or custom cost functions."
+431659bb,What is a confusion matrix?,"A table showing counts of True Positives, False Positives, True Negatives, and False Negatives for classification tasks, forming the basis of many metrics."
+f623098c,What is the difference between population and sample?,A population is the full set; a sample is a subset used to infer about the population. Statistics computed on samples estimate population parameters.
+9163667b,What is p‑value?,"Given the null hypothesis is true, the probability of observing a result at least as extreme as the one obtained. Small p‑values suggest evidence against the null."
+10a61ae7,What is confidence interval?,"A range built from sample data that likely contains the true parameter a specified proportion of the time (e.g., 95%)."
+d6568582,When use t‑test vs z‑test?,Use z‑test when population variance is known and sample is large; t‑test when variance is unknown or sample is small. Both compare means under assumptions.
+2070730e,What is type I and type II error?,Type I (false positive) rejects a true null; Type II (false negative) fails to reject a false null. Alpha controls Type I; power relates to Type II.
+ac1d28cd,What is correlation vs causation?,"Correlation measures association, not cause. Causation implies that changes in one variable produce changes in another, usually established via experiments or causal methods."
+0b3544b9,What is A/B testing?,A controlled experiment comparing two variants. Random assignment isolates the effect of a change; statistical tests determine significance.
+f6d71af6,What is multiple testing problem?,"Running many tests inflates false positive rate; adjust using Bonferroni, Holm, or FDR procedures like Benjamini‑Hochberg."
+68e7b99a,What is heteroscedasticity?,Non‑constant variance of errors across levels of an independent variable. It violates linear regression assumptions; use robust SEs or transform/alternate models.
+d28e6b89,What is multicollinearity?,High correlation among predictors makes coefficient estimates unstable. Detect with VIF; mitigate by dropping/combining features or using regularization.
+1899d08a,What is one‑hot encoding vs label encoding?,"One‑hot creates binary columns for categories; label encoding maps categories to integers. For tree models label encoding can work; for linear/NN, prefer one‑hot or embeddings."
+afe907d0,What is target encoding and when to use it?,Replace categories with aggregated target statistics. Useful for high‑cardinality categorical features; must use CV and smoothing to avoid leakage.
+8153d579,How do you handle missing values?,"Analyze missingness mechanism (MCAR/MAR/MNAR), impute numerics (median/knn), categories (mode/'Unknown'), or use models handling NaNs; always impute within CV pipeline."
+32325686,What is feature scaling and why needed?,"Scaling puts features on comparable ranges (standardization/normalization). Many algorithms (k‑NN, SVM, GD‑based) benefit from scaled inputs."
+ee07e50c,What is PCA?,"Principal Component Analysis projects data to orthogonal components capturing maximum variance, useful for compression, noise reduction, and visualization."
+c8323584,What is SMOTE?,Synthetic Minority Over‑sampling Technique creates synthetic samples for minority class to address class imbalance; apply only on training data within CV folds.
+586e0eb5,What is feature selection vs extraction?,"Selection chooses a subset (filter/wrapper/embedded). Extraction transforms features (e.g., PCA, autoencoders) into new representations."
+0ab5845e,What is bias‑variance trade‑off?,Bias is error from wrong assumptions; variance is sensitivity to fluctuations in training data. Model complexity controls the trade‑off.
+403ad3b3,How does k‑NN work?,Predicts using labels/values of the k closest samples under a distance metric. Sensitive to scaling and irrelevant features.
+71b4161a,What is the difference between bagging and boosting?,"Bagging averages many models trained on bootstrap samples to reduce variance. Boosting builds models sequentially to correct previous errors, reducing bias."
+52284f0d,How do random forests reduce overfitting?,"By averaging many decorrelated trees built on bootstraps and random feature subsets at each split, improving generalization."
+e1e4bb72,What is gradient boosting?,"An additive model built by sequentially fitting weak learners (trees) to residuals/gradients of a loss function (e.g., XGBoost, LightGBM, CatBoost)."
+9d2c7c91,When use SVM?,When data has clear margins; with kernels it handles nonlinear boundaries. Sensitive to scaling; choose C and gamma carefully.
+f2a52772,What is regularization (L1/L2)?,Penalties added to loss to discourage large weights. L1 encourages sparsity (feature selection); L2 shrinks weights to improve generalization.
+88111f52,What is logistic regression output?,It models log‑odds to estimate class probabilities. Thresholding the probability yields class predictions.
+577e510c,What is cross‑entropy loss?,A loss for probabilistic classification measuring divergence between true labels and predicted probabilities. Lower is better.
+17c9dc8e,What is ROC‑AUC vs PR‑AUC?,ROC‑AUC insensitive to class imbalance; PR‑AUC focuses on positive class quality. Use PR‑AUC for highly imbalanced problems.
+b9be2fc5,How do you tune hyperparameters?,Use Grid/Random search or Bayesian optimization over CV folds; monitor validation metrics and apply early stopping when supported.
+4c08a27d,What is early stopping?,Stop training when validation performance stops improving to prevent overfitting and save compute.
+686f2aa6,How do you calibrate probabilities?,Use Platt scaling or isotonic regression on a validation set to make predicted probabilities better reflect true likelihoods.
+dab46c34,What is SHAP?,"SHAP values attribute contributions of features to individual predictions based on cooperative game theory, enabling local/global explanations."
+d08a9dfe,How do you detect data drift?,"Monitor feature distributions and performance over time (KS test, PSI, Wasserstein distance) and set alerts to retrain/investigate."
+cf7d813b,How is time‑series CV different?,It preserves temporal order using rolling/expanding windows. Never shuffle across time or leak future information into training.
+055ad035,What are ARIMA components?,"AR: autoregression, I: differencing to remove trend, MA: moving average of residuals. Seasonal variants include seasonal terms."
+7a438ae2,What is prophet used for?,"Additive time‑series forecasting model with trend, seasonality, and holiday effects, robust to missing data/outliers."
+309fb966,How to handle seasonality and trend?,"Use differencing, seasonal dummies, Fourier terms, or models that capture seasonality (SARIMA, Prophet, TBATS)."
+4188dda4,What is stationarity and how to test it?,A stationary series has constant mean/variance over time. Test with ADF/KPSS and inspect ACF/PACF plots.
+cf1bfd82,What is TF‑IDF?,Term Frequency‑Inverse Document Frequency weights terms by how specific they are to a document relative to the corpus.
+dfe599ed,What are word embeddings?,"Dense vector representations of words/sentences/documents capturing semantic similarity (Word2Vec, GloVe, FastText, transformer embeddings)."
+8cff359b,What is stemming vs lemmatization?,Stemming trims suffixes crudely; lemmatization uses vocabulary and morphology to return base forms. Lemmatization is cleaner but heavier.
+cff1a6f1,What is transformer architecture?,"A neural architecture based on self‑attention that models relationships between tokens in parallel, enabling large language models like BERT and GPT."
+6a63a4d9,What is fine‑tuning vs prompt‑tuning?,Fine‑tuning updates model weights on task data; prompt‑tuning keeps weights fixed and learns small prompt parameters or provides instruction examples.
+9f155924,How to evaluate text classification?,"Use accuracy/F1/ROC‑AUC and confusion matrices; also inspect class‑wise metrics, calibration, and error analysis with examples."
+0a66dfa2,What is convolution in CNNs?,A sliding dot‑product applying shared filters across spatial locations to detect local patterns like edges and textures.
+9cd5da4f,What is pooling?,"Downsampling (max/avg) reduces spatial dimensions, providing translation invariance and reducing computation."
+b6da0181,What is transfer learning?,"Reusing a model pretrained on large datasets (e.g., ImageNet) by fine‑tuning on your dataset to improve performance with less data."
+09181267,What is data augmentation?,"Transforms like flips, crops, color jitter, and mixup that increase effective training data and reduce overfitting."
+2dbcdcc2,What is gradient descent?,"An optimization method that updates parameters in the negative gradient direction of the loss function; variants include SGD, Adam, RMSprop."
+6b8f4899,What is batch normalization?,Normalizes intermediate activations per batch to stabilize training and allow higher learning rates; adds scale/shift parameters.
+1b1a9beb,What is dropout?,Randomly zeroing activations during training to prevent co‑adaptation and overfitting; disabled at inference.
+fa3f81ff,What is vanishing/exploding gradient?,"Gradients shrink or grow exponentially through deep networks; mitigated by residual connections, proper initialization, normalization, and gated architectures."
+a2247463,What is attention?,"A mechanism that learns to weight parts of the input sequence when computing representations, improving long‑range dependency modeling."
+0f616328,What is the difference between INNER JOIN and LEFT JOIN?,INNER returns only matching rows; LEFT returns all rows from the left table and matches from the right (or NULLs).
+1b05c510,How do you handle duplicates in SQL?,Use DISTINCT to remove duplicates in results; identify duplicates with GROUP BY/HAVING or window functions; fix at source when possible.
+0d30aaa3,What is a window function?,"Functions like ROW_NUMBER, RANK, SUM OVER(PARTITION BY ...) that operate across row windows without collapsing rows."
+b0ea7d91,What is normalization vs denormalization?,"Normalization reduces redundancy via relational design; denormalization adds redundancy for read performance (e.g., star schema for analytics)."
+58717d99,What is an ML pipeline?,"A sequence of steps (ingest → validate → transform → train → evaluate → deploy) that is versioned, reproducible, and automated."
+289d2259,How do you serve a model?,"Expose via REST/gRPC (FastAPI/Flask), batch jobs, or streaming. Containerize with Docker, orchestrate with Kubernetes or serverless."
+dcae1e41,What is model monitoring?,"Tracking data/feature drift, prediction distributions, latency, and business KPIs; trigger alerts and retraining when thresholds exceed."
+c4dcbbc8,How do you track experiments?,"Use MLflow/Weights & Biases to log parameters, code, datasets, metrics, and artifacts for reproducibility and comparison."
+11c3e70f,What is feature store?,"A centralized service to create, store, and serve consistent features for training and online inference (e.g., Feast)."
+8447a4fe,How do you handle model versioning?,"Version code, data, and artifacts. Use semantic tags, registries, and clear promotion flows (staging → production)."
+e670578a,What is fairness in ML?,"Ensuring model outcomes do not unjustly disadvantage protected groups. Use fairness metrics, bias audits, and representative data."
+6ddbc87d,How do you mitigate bias?,"Balance datasets, adjust thresholds, use debiasing algorithms, include fairness constraints, and monitor outcomes post‑deployment."
+1d88e70d,What is explainability vs interpretability?,"Explainability provides post‑hoc insights (SHAP/LIME). Interpretability relies on transparent models (linear, trees) and human‑understandable structure."
+4d9237eb,What is differential privacy?,A framework adding carefully calibrated noise so individual contributions cannot be inferred while preserving aggregate utility.
+d1401e20,What is an embedding?,"A dense vector representation of text/images used to measure semantic similarity, clustering, retrieval, and as model inputs."
+ed8531b0,What is RAG (Retrieval‑Augmented Generation)?,"A pattern where external documents are retrieved via vector search and fed into a generator model to produce grounded, up‑to‑date responses."
+d47b4ce7,How do vector databases differ from relational DBs?,Vector DBs index high‑dimensional vectors with ANN algorithms for similarity search; relational DBs store structured data with SQL queries.
+f56488ca,What is prompt engineering?,"Techniques to guide LLM behavior using system instructions, examples (few‑shot), constraints, and output formatting."
+a4e9a871,How to evaluate LLMs for a task?,"Use task‑specific eval sets, human review, automatic metrics (BLEU/ROUGE for text), and check grounding/faithfulness in RAG."
+a2fc5a45,What is hallucination?,"Confident but incorrect generation. Reduce with retrieval grounding, citations, constrained decoding, or smaller task‑specific models."
+0f16b75c,What is function/tool calling?,Allowing an LLM to call external tools/APIs by emitting structured arguments; the app runs the tool and feeds results back to the model.
+88f6ad11,What is temperature vs top‑p?,Temperature scales logits to control randomness; top‑p nucleus sampling chooses from the smallest set of tokens whose cumulative prob ≥ p.
+d7bee772,How to handle large CSVs in pandas?,"Use chunksize to stream, specify dtypes, use pyarrow engine, or move to Dask/Polars for bigger‑than‑memory datasets."
+0dd884aa,What is the difference between apply and vectorization?,Vectorized operations use optimized C/NumPy loops and are faster; apply is Python‑level and slower. Prefer vectorization when possible.
+730402ff,How do you merge/join DataFrames?,Use merge with keys and join types (inner/left/right/outer). Ensure keys are cleaned and deduplicated to avoid blowups.
+dac37e27,How to detect outliers?,"Use domain rules, z‑scores/MAD, IQR, isolation forest, or robust models; always validate with context."
+f2ca829c,How to deal with imbalanced classes?,"Use appropriate metrics, resampling (SMOTE/undersampling), class weights, anomaly detection framing, or cost‑sensitive learning."
+9cc8ed21,What is XGBoost and why popular?,"An efficient gradient boosting library with regularization, tree pruning, and advanced handling of sparsity and missing values."
+22983542,When should you prefer linear models?,"When interpretability is key, features are roughly linear, and the dataset is high‑dimensional but not huge. Regularization helps generalization."
+6c2a0d50,What is L1 vs Elastic Net?,L1 drives sparsity; Elastic Net combines L1 and L2 to handle correlated features while keeping some sparsity.
+9e949085,How to choose k in k‑means?,"Use elbow, silhouette, gap statistic, or stability analysis; also validate clusters against business usefulness."
+830f3022,What are common pitfalls in k‑means?,Sensitive to scale and initialization; assumes spherical clusters; empty clusters; poor with categorical/irregular shapes.
+53fc9462,How to interpret principal components?,"Examine feature loadings, variance explained, and contribution plots; rotate if necessary; remember PCs are linear combinations."
+20589d5c,What is cosine similarity and when to use it?,"Measures angle between vectors, focusing on direction not magnitude—useful for text embeddings and high‑dimensional sparse data."
+0bb4d881,What is MAP@K and NDCG?,Metrics for ranking/recommendation evaluating ordering quality; NDCG discounts lower positions; MAP averages precision across queries.
+51b8663e,How do you set up reproducibility?,"Fix random seeds, log software/hardware versions, pin dependencies, and track data snapshot and configuration."
+72a080ed,How to profile/optimize Python code?,"Use cProfile, line_profiler, or py-spy; vectorize NumPy, avoid Python loops, cache intermediate results, and use multiprocessing when appropriate."
+28388bb7,What is the purpose of a requirements.txt or pyproject.toml?,They declare dependencies and versions to ensure the same environment can be recreated across machines and CI/CD.
+bda17289,How do you document a model?,"Provide problem context, data sources, assumptions, features, training procedure, metrics, limitations, bias/fairness checks, and monitoring plan."
+f68d9e56,What is the golden rule for deploying ML?,"Prefer the simplest model that meets requirements reliably; optimize for maintainability, observability, and user impact, not only leaderboard scores."

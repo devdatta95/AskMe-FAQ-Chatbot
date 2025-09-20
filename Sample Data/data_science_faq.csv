@@ -1,0 +1,103 @@
+question_id,question,answer
+4b2758b2,"What is the difference between data science, machine learning, and AI?","Data science covers the end‑to‑end process of extracting insights from data. Machine learning is a subset focused on algorithms that learn patterns. AI is a broader goal of building systems that mimic intelligent behavior, often using ML."
+5f4afe56,What is the typical data science workflow?,"Define the problem, collect data, explore (EDA), clean/feature engineer, split data, select/train models, evaluate/validate, deploy, monitor, and iterate."
+c49497a2,What is EDA and why is it important?,"Exploratory Data Analysis uses statistics and visualizations to understand distributions, spot anomalies, test hypotheses, and guide feature engineering and modeling decisions."
+f8c82a5c,What is data leakage?,"When information from outside the training dataset (often from the test set or future data) is used to create the model, inflating performance metrics. Leakage breaks generalization."
+caf97d35,How do you prevent data leakage?,"Perform all preprocessing steps (scaling, imputation, encoding, feature creation) inside a pipeline fit only on training data, and keep a strict train/validation/test split by time or ID as appropriate."
+a26e1efd,"What is the difference between training, validation, and test sets?","Training is used to fit models, validation is used for model/parameter selection, and the test set provides an unbiased final performance estimate."
+5a4833f3,When should you use cross‑validation?,"Use k‑fold CV when data is limited to get a more reliable estimate than a single split. For time series, use time‑series CV (rolling/expanding windows)."
+9930fadf,What is a baseline model and why have one?,"A simple model (e.g., mean predictor, logistic regression) that sets a performance floor to beat. It helps detect issues and measure incremental value of complex methods."
+37b7e64f,How do you choose evaluation metrics?,"Pick metrics aligned to business goals and class balance: accuracy, precision/recall/F1, ROC‑AUC, PR‑AUC, log loss, RMSE/MAE/MAPE, lift, profit‑based metrics, or custom cost functions."
+431659bb,What is a confusion matrix?,"A table showing counts of True Positives, False Positives, True Negatives, and False Negatives for classification tasks, forming the basis of many metrics."
+f623098c,What is the difference between population and sample?,A population is the full set; a sample is a subset used to infer about the population. Statistics computed on samples estimate population parameters.
+9163667b,What is p‑value?,"Given the null hypothesis is true, the probability of observing a result at least as extreme as the one obtained. Small p‑values suggest evidence against the null."
+10a61ae7,What is confidence interval?,"A range built from sample data that likely contains the true parameter a specified proportion of the time (e.g., 95%)."
+d6568582,When use t‑test vs z‑test?,Use z‑test when population variance is known and sample is large; t‑test when variance is unknown or sample is small. Both compare means under assumptions.
+2070730e,What is type I and type II error?,Type I (false positive) rejects a true null; Type II (false negative) fails to reject a false null. Alpha controls Type I; power relates to Type II.
+ac1d28cd,What is correlation vs causation?,"Correlation measures association, not cause. Causation implies that changes in one variable produce changes in another, usually established via experiments or causal methods."
+0b3544b9,What is A/B testing?,A controlled experiment comparing two variants. Random assignment isolates the effect of a change; statistical tests determine significance.
+f6d71af6,What is multiple testing problem?,"Running many tests inflates false positive rate; adjust using Bonferroni, Holm, or FDR procedures like Benjamini‑Hochberg."
+68e7b99a,What is heteroscedasticity?,Non‑constant variance of errors across levels of an independent variable. It violates linear regression assumptions; use robust SEs or transform/alternate models.
+d28e6b89,What is multicollinearity?,High correlation among predictors makes coefficient estimates unstable. Detect with VIF; mitigate by dropping/combining features or using regularization.
+1899d08a,What is one‑hot encoding vs label encoding?,"One‑hot creates binary columns for categories; label encoding maps categories to integers. For tree models label encoding can work; for linear/NN, prefer one‑hot or embeddings."
+afe907d0,What is target encoding and when to use it?,Replace categories with aggregated target statistics. Useful for high‑cardinality categorical features; must use CV and smoothing to avoid leakage.
+8153d579,How do you handle missing values?,"Analyze missingness mechanism (MCAR/MAR/MNAR), impute numerics (median/knn), categories (mode/'Unknown'), or use models handling NaNs; always impute within CV pipeline."
+32325686,What is feature scaling and why needed?,"Scaling puts features on comparable ranges (standardization/normalization). Many algorithms (k‑NN, SVM, GD‑based) benefit from scaled inputs."
+ee07e50c,What is PCA?,"Principal Component Analysis projects data to orthogonal components capturing maximum variance, useful for compression, noise reduction, and visualization."
+c8323584,What is SMOTE?,Synthetic Minority Over‑sampling Technique creates synthetic samples for minority class to address class imbalance; apply only on training data within CV folds.
+586e0eb5,What is feature selection vs extraction?,"Selection chooses a subset (filter/wrapper/embedded). Extraction transforms features (e.g., PCA, autoencoders) into new representations."
+0ab5845e,What is bias‑variance trade‑off?,Bias is error from wrong assumptions; variance is sensitivity to fluctuations in training data. Model complexity controls the trade‑off.
+403ad3b3,How does k‑NN work?,Predicts using labels/values of the k closest samples under a distance metric. Sensitive to scaling and irrelevant features.
+71b4161a,What is the difference between bagging and boosting?,"Bagging averages many models trained on bootstrap samples to reduce variance. Boosting builds models sequentially to correct previous errors, reducing bias."
+52284f0d,How do random forests reduce overfitting?,"By averaging many decorrelated trees built on bootstraps and random feature subsets at each split, improving generalization."
+e1e4bb72,What is gradient boosting?,"An additive model built by sequentially fitting weak learners (trees) to residuals/gradients of a loss function (e.g., XGBoost, LightGBM, CatBoost)."
+9d2c7c91,When use SVM?,When data has clear margins; with kernels it handles nonlinear boundaries. Sensitive to scaling; choose C and gamma carefully.
+f2a52772,What is regularization (L1/L2)?,Penalties added to loss to discourage large weights. L1 encourages sparsity (feature selection); L2 shrinks weights to improve generalization.
+88111f52,What is logistic regression output?,It models log‑odds to estimate class probabilities. Thresholding the probability yields class predictions.
+577e510c,What is cross‑entropy loss?,A loss for probabilistic classification measuring divergence between true labels and predicted probabilities. Lower is better.
+17c9dc8e,What is ROC‑AUC vs PR‑AUC?,ROC‑AUC insensitive to class imbalance; PR‑AUC focuses on positive class quality. Use PR‑AUC for highly imbalanced problems.
+b9be2fc5,How do you tune hyperparameters?,Use Grid/Random search or Bayesian optimization over CV folds; monitor validation metrics and apply early stopping when supported.
+4c08a27d,What is early stopping?,Stop training when validation performance stops improving to prevent overfitting and save compute.
+686f2aa6,How do you calibrate probabilities?,Use Platt scaling or isotonic regression on a validation set to make predicted probabilities better reflect true likelihoods.
+dab46c34,What is SHAP?,"SHAP values attribute contributions of features to individual predictions based on cooperative game theory, enabling local/global explanations."
+d08a9dfe,How do you detect data drift?,"Monitor feature distributions and performance over time (KS test, PSI, Wasserstein distance) and set alerts to retrain/investigate."
+cf7d813b,How is time‑series CV different?,It preserves temporal order using rolling/expanding windows. Never shuffle across time or leak future information into training.
+055ad035,What are ARIMA components?,"AR: autoregression, I: differencing to remove trend, MA: moving average of residuals. Seasonal variants include seasonal terms."
+7a438ae2,What is prophet used for?,"Additive time‑series forecasting model with trend, seasonality, and holiday effects, robust to missing data/outliers."
+309fb966,How to handle seasonality and trend?,"Use differencing, seasonal dummies, Fourier terms, or models that capture seasonality (SARIMA, Prophet, TBATS)."
+4188dda4,What is stationarity and how to test it?,A stationary series has constant mean/variance over time. Test with ADF/KPSS and inspect ACF/PACF plots.
+cf1bfd82,What is TF‑IDF?,Term Frequency‑Inverse Document Frequency weights terms by how specific they are to a document relative to the corpus.
+dfe599ed,What are word embeddings?,"Dense vector representations of words/sentences/documents capturing semantic similarity (Word2Vec, GloVe, FastText, transformer embeddings)."
+8cff359b,What is stemming vs lemmatization?,Stemming trims suffixes crudely; lemmatization uses vocabulary and morphology to return base forms. Lemmatization is cleaner but heavier.
+cff1a6f1,What is transformer architecture?,"A neural architecture based on self‑attention that models relationships between tokens in parallel, enabling large language models like BERT and GPT."
+6a63a4d9,What is fine‑tuning vs prompt‑tuning?,Fine‑tuning updates model weights on task data; prompt‑tuning keeps weights fixed and learns small prompt parameters or provides instruction examples.
+9f155924,How to evaluate text classification?,"Use accuracy/F1/ROC‑AUC and confusion matrices; also inspect class‑wise metrics, calibration, and error analysis with examples."
+0a66dfa2,What is convolution in CNNs?,A sliding dot‑product applying shared filters across spatial locations to detect local patterns like edges and textures.
+9cd5da4f,What is pooling?,"Downsampling (max/avg) reduces spatial dimensions, providing translation invariance and reducing computation."
+b6da0181,What is transfer learning?,"Reusing a model pretrained on large datasets (e.g., ImageNet) by fine‑tuning on your dataset to improve performance with less data."
+09181267,What is data augmentation?,"Transforms like flips, crops, color jitter, and mixup that increase effective training data and reduce overfitting."
+2dbcdcc2,What is gradient descent?,"An optimization method that updates parameters in the negative gradient direction of the loss function; variants include SGD, Adam, RMSprop."
+6b8f4899,What is batch normalization?,Normalizes intermediate activations per batch to stabilize training and allow higher learning rates; adds scale/shift parameters.
+1b1a9beb,What is dropout?,Randomly zeroing activations during training to prevent co‑adaptation and overfitting; disabled at inference.
+fa3f81ff,What is vanishing/exploding gradient?,"Gradients shrink or grow exponentially through deep networks; mitigated by residual connections, proper initialization, normalization, and gated architectures."
+a2247463,What is attention?,"A mechanism that learns to weight parts of the input sequence when computing representations, improving long‑range dependency modeling."
+0f616328,What is the difference between INNER JOIN and LEFT JOIN?,INNER returns only matching rows; LEFT returns all rows from the left table and matches from the right (or NULLs).
+1b05c510,How do you handle duplicates in SQL?,Use DISTINCT to remove duplicates in results; identify duplicates with GROUP BY/HAVING or window functions; fix at source when possible.
+0d30aaa3,What is a window function?,"Functions like ROW_NUMBER, RANK, SUM OVER(PARTITION BY ...) that operate across row windows without collapsing rows."
+b0ea7d91,What is normalization vs denormalization?,"Normalization reduces redundancy via relational design; denormalization adds redundancy for read performance (e.g., star schema for analytics)."
+58717d99,What is an ML pipeline?,"A sequence of steps (ingest → validate → transform → train → evaluate → deploy) that is versioned, reproducible, and automated."
+289d2259,How do you serve a model?,"Expose via REST/gRPC (FastAPI/Flask), batch jobs, or streaming. Containerize with Docker, orchestrate with Kubernetes or serverless."
+dcae1e41,What is model monitoring?,"Tracking data/feature drift, prediction distributions, latency, and business KPIs; trigger alerts and retraining when thresholds exceed."
+c4dcbbc8,How do you track experiments?,"Use MLflow/Weights & Biases to log parameters, code, datasets, metrics, and artifacts for reproducibility and comparison."
+11c3e70f,What is feature store?,"A centralized service to create, store, and serve consistent features for training and online inference (e.g., Feast)."
+8447a4fe,How do you handle model versioning?,"Version code, data, and artifacts. Use semantic tags, registries, and clear promotion flows (staging → production)."
+e670578a,What is fairness in ML?,"Ensuring model outcomes do not unjustly disadvantage protected groups. Use fairness metrics, bias audits, and representative data."
+6ddbc87d,How do you mitigate bias?,"Balance datasets, adjust thresholds, use debiasing algorithms, include fairness constraints, and monitor outcomes post‑deployment."
+1d88e70d,What is explainability vs interpretability?,"Explainability provides post‑hoc insights (SHAP/LIME). Interpretability relies on transparent models (linear, trees) and human‑understandable structure."
+4d9237eb,What is differential privacy?,A framework adding carefully calibrated noise so individual contributions cannot be inferred while preserving aggregate utility.
+d1401e20,What is an embedding?,"A dense vector representation of text/images used to measure semantic similarity, clustering, retrieval, and as model inputs."
+ed8531b0,What is RAG (Retrieval‑Augmented Generation)?,"A pattern where external documents are retrieved via vector search and fed into a generator model to produce grounded, up‑to‑date responses."
+d47b4ce7,How do vector databases differ from relational DBs?,Vector DBs index high‑dimensional vectors with ANN algorithms for similarity search; relational DBs store structured data with SQL queries.
+f56488ca,What is prompt engineering?,"Techniques to guide LLM behavior using system instructions, examples (few‑shot), constraints, and output formatting."
+a4e9a871,How to evaluate LLMs for a task?,"Use task‑specific eval sets, human review, automatic metrics (BLEU/ROUGE for text), and check grounding/faithfulness in RAG."
+a2fc5a45,What is hallucination?,"Confident but incorrect generation. Reduce with retrieval grounding, citations, constrained decoding, or smaller task‑specific models."
+0f16b75c,What is function/tool calling?,Allowing an LLM to call external tools/APIs by emitting structured arguments; the app runs the tool and feeds results back to the model.
+88f6ad11,What is temperature vs top‑p?,Temperature scales logits to control randomness; top‑p nucleus sampling chooses from the smallest set of tokens whose cumulative prob ≥ p.
+d7bee772,How to handle large CSVs in pandas?,"Use chunksize to stream, specify dtypes, use pyarrow engine, or move to Dask/Polars for bigger‑than‑memory datasets."
+0dd884aa,What is the difference between apply and vectorization?,Vectorized operations use optimized C/NumPy loops and are faster; apply is Python‑level and slower. Prefer vectorization when possible.
+730402ff,How do you merge/join DataFrames?,Use merge with keys and join types (inner/left/right/outer). Ensure keys are cleaned and deduplicated to avoid blowups.
+dac37e27,How to detect outliers?,"Use domain rules, z‑scores/MAD, IQR, isolation forest, or robust models; always validate with context."
+f2ca829c,How to deal with imbalanced classes?,"Use appropriate metrics, resampling (SMOTE/undersampling), class weights, anomaly detection framing, or cost‑sensitive learning."
+9cc8ed21,What is XGBoost and why popular?,"An efficient gradient boosting library with regularization, tree pruning, and advanced handling of sparsity and missing values."
+22983542,When should you prefer linear models?,"When interpretability is key, features are roughly linear, and the dataset is high‑dimensional but not huge. Regularization helps generalization."
+6c2a0d50,What is L1 vs Elastic Net?,L1 drives sparsity; Elastic Net combines L1 and L2 to handle correlated features while keeping some sparsity.
+9e949085,How to choose k in k‑means?,"Use elbow, silhouette, gap statistic, or stability analysis; also validate clusters against business usefulness."
+830f3022,What are common pitfalls in k‑means?,Sensitive to scale and initialization; assumes spherical clusters; empty clusters; poor with categorical/irregular shapes.
+53fc9462,How to interpret principal components?,"Examine feature loadings, variance explained, and contribution plots; rotate if necessary; remember PCs are linear combinations."
+20589d5c,What is cosine similarity and when to use it?,"Measures angle between vectors, focusing on direction not magnitude—useful for text embeddings and high‑dimensional sparse data."
+0bb4d881,What is MAP@K and NDCG?,Metrics for ranking/recommendation evaluating ordering quality; NDCG discounts lower positions; MAP averages precision across queries.
+51b8663e,How do you set up reproducibility?,"Fix random seeds, log software/hardware versions, pin dependencies, and track data snapshot and configuration."
+72a080ed,How to profile/optimize Python code?,"Use cProfile, line_profiler, or py-spy; vectorize NumPy, avoid Python loops, cache intermediate results, and use multiprocessing when appropriate."
+28388bb7,What is the purpose of a requirements.txt or pyproject.toml?,They declare dependencies and versions to ensure the same environment can be recreated across machines and CI/CD.
+bda17289,How do you document a model?,"Provide problem context, data sources, assumptions, features, training procedure, metrics, limitations, bias/fairness checks, and monitoring plan."
+f68d9e56,What is the golden rule for deploying ML?,"Prefer the simplest model that meets requirements reliably; optimize for maintainability, observability, and user impact, not only leaderboard scores."

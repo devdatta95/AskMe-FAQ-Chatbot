@@ -1,0 +1,51 @@
+question_id,question,answer
+fb3adbc6,How do I open a savings account?,"You can open a savings account online via our website/app or at any branch. Keep your PAN, Aadhaar (or valid ID), address proof, and a passport photo handy. Complete e‑KYC and an initial deposit may be required."
+c1fca080,What documents are required for KYC?,"Typically PAN, Aadhaar or another government ID, and current address proof (utility bill/rent agreement). For non-residents, passport and visa/OCI are required. Originals may be verified."
+a4c2f1ff,How long does it take to activate a new account?,Online e‑KYC accounts are usually activated within minutes to 24 hours. Branch-based KYC may take 1–2 business days after verification.
+4c2ed0ba,How can I update my address?,Update your address from Profile > Personal Details in netbanking/app or visit a branch with address proof. Some changes may require OTP/e‑sign.
+ad3ee8ee,How do I change my registered mobile number?,"Use Profile > Mobile Number in netbanking/app to initiate the change and verify with OTP. Alternatively, visit a branch with a valid ID."
+278da013,How do I change my email ID?,"Go to Profile > Contact Details in netbanking/app, enter the new email, and verify via OTP link. Changes reflect instantly after verification."
+d78399f7,Where do I find the CVV2?,CVV2 is the 3‑digit code on the back of your Visa/Mastercard (or 4‑digit code on the front for Amex). Keep it confidential and never share it.
+c38dd7e4,How do I activate my new debit card?,Activate via app/netbanking (Cards > Activate) or by making your first transaction at an ATM with PIN. Some cards auto‑activate on delivery + OTP.
+09307dd0,How do I set or change my card PIN?,Use the app/netbanking (Cards > Set/Change PIN) and authenticate with OTP. You can also change PIN at our ATMs.
+12f18675,What is the ATM withdrawal limit?,"Limits depend on card type. Typical daily cash withdrawal limit is ₹20,000–₹50,000 for standard debit cards. Check Cards > Limits in the app."
+58becb98,How do I block my lost card?,Immediately block in the app/netbanking (Cards > Block/Hotlist) or call our helpline. You can request a replacement card from the same menu.
+f81b5612,Can I get a virtual card for online payments?,Yes. Create a virtual card in the app (Cards > Virtual Card). It has a different number to reduce fraud risk and can be disabled anytime.
+6b16f1bf,How do I register for netbanking?,"Tap ‘New User’ on the login page, enter your customer ID/account details, and verify via OTP. Set your username and password to complete setup."
+e2631ba9,I forgot my netbanking password. What should I do?,"Use ‘Forgot Password’ on the login page. Verify via OTP and reset your password. If you’re locked out, wait 30 minutes or contact support."
+134456b7,What is the UPI transfer limit?,UPI transfers are typically limited to ₹1 lakh/day per bank by default. Some accounts/cards have lower limits. You can view your limit in the app.
+4f02704c,Why did my UPI transfer fail?,"Common reasons: incorrect PIN, network issues, limit exceeded, or downtime at beneficiary bank. Retrying after a few minutes often resolves it."
+c54d5f06,What are NEFT/RTGS/IMPS timings?,IMPS is 24x7. NEFT is now 24x7 (half‑hourly batches). RTGS is available 24x7 for full‑value payments except short maintenance windows.
+e439e58e,How do I add a beneficiary for fund transfer?,"Go to Transfers > Add Beneficiary, enter IFSC and account details, and confirm via OTP. Activation may take up to 30 minutes for security."
+33cbd6f8,How do I download my account statement?,"In the app/netbanking, go to Accounts > Statements, choose the period and format (PDF/Excel), then download. You can also enable e‑statements."
+211d6202,How do I enable international transactions on my card?,"Toggle International Usage under Cards > Controls in the app, then set POS/Online/ATM permissions and per‑channel limits."
+d2e4c403,How do I set spending limits on my card?,"Use Cards > Controls to set per‑transaction and daily limits for ATM, POS, and online channels. Changes apply instantly after OTP verification."
+4c7230d2,What are the charges for ATM withdrawals?,First few withdrawals at own-bank ATMs are free each month; thereafter charges may apply. Withdrawals at other-bank ATMs may have fees after free limits.
+59c56132,Are there charges for NEFT/RTGS/IMPS?,IMPS often has a small fee; NEFT is usually low-cost or free on digital channels; RTGS may be free for personal accounts. Check our latest schedule of charges.
+d823774b,Is there a minimum balance requirement?,"Yes for some account variants. If the average monthly balance falls below the threshold, a non-maintenance fee may apply. See account T&Cs."
+04fa32ea,How can I apply for a personal loan?,"Check eligibility in the app under Loans. If eligible, submit KYC/income details and accept the offer. Disbursal is usually quick after approval."
+cb93a639,How is EMI calculated?,"EMI depends on principal, interest rate, and tenure using the reducing-balance method. Our EMI calculator in the app shows exact amounts."
+b971d509,Can I prepay my loan?,Yes. You can prepay partially or fully. Prepayment charges may apply depending on the product and whether the rate is fixed or floating.
+60b8f25d,What is the current interest rate for fixed deposits?,Rates vary by tenure and may change. Please check the app or Interest Rates page for the latest FD rates.
+17d76559,How do I open a fixed deposit (FD) online?,"Go to Deposits > Open FD, select amount and tenure, choose payout/reinvestment, and confirm via OTP. FD receipt is available instantly."
+9c1ef5e7,What is the penalty for premature FD withdrawal?,A premature closure penalty and reduced interest may apply depending on tenure completed. Exact deduction is shown before confirmation.
+8945c1c1,What is a recurring deposit (RD)?,An RD lets you invest a fixed amount monthly for a chosen tenure. Interest is similar to FD. Create one in the app under Deposits > Open RD.
+22652c2b,I did not make a transaction. How do I report fraud?,Block your card immediately and call our 24x7 helpline. Raise a dispute from the app (Help > Dispute Transaction). We will investigate and update you.
+43bb01bf,Why am I not receiving OTPs?,"Ensure your number has network coverage and SMS is enabled. Check DND, storage space, and that your number is updated with the bank."
+75dc7c4f,How can I keep my account secure?,"Never share OTP/PIN/CVV/passwords. Enable two‑factor authentication, set transaction limits, and use virtual cards for online payments."
+c633a749,How do I dispute a failed or duplicate debit card transaction?,Go to Help > Card Dispute in the app and select the transaction. Provide brief details and submit. We’ll acknowledge and keep you updated.
+a9aa1433,How to recognize phishing messages?,"We never ask for OTPs, passwords, or links to update KYC via random emails/SMS. Verify senders and URLs; when in doubt, contact support."
+784da194,How do I request a cheque book?,Request from the app under Services > Cheque Book or at a branch. Delivery usually takes 3–5 working days.
+23c838ac,How do I stop a cheque payment?,Use Services > Stop Cheque in the app/netbanking. Enter cheque number(s) and confirm with OTP. Charges may apply.
+94002e0b,What is cheque clearing time?,Local cheques typically clear in 1–2 working days. Outstation cheques may take longer depending on the drawee bank.
+2d5fae1d,How can NRIs open an account (NRE/NRO)?,"Submit passport, visa/OCI, overseas address proof, and photographs. You can apply online; in‑person KYC or notarized docs may be required."
+517f5fd7,Can I receive international remittances?,"Yes. For SWIFT transfers, share your account number, SWIFT/BIC, and branch IFSC. Charges and FX rates apply."
+eb377615,What exchange rate will I get?,Rates are market‑linked and vary during the day. The rate applicable is shown on the confirmation screen before you complete the transaction.
+99f878dd,How do I get interest/tax certificates?,"Download under Services > Certificates in app/netbanking (e.g., FD interest, home loan interest, TDS)."
+e2627c97,How do I register a complaint or feedback?,"Use Help & Support in the app, email us, or visit a branch. You’ll receive a ticket number and status updates."
+aab41fde,What are branch working hours?,Most branches operate Mon–Fri 10am–4pm and Sat 10am–2pm (2nd/4th Sat closed). Hours can vary—please check Branch Locator.
+465a58ae,How do I close my account?,Please visit the home branch with a valid ID to submit an account closure request. Ensure there are no outstanding dues or holds.
+44559449,How do I enable or disable contactless payments?,Toggle NFC/Contactless under Cards > Controls in the app. Limits can be set per transaction.
+b92b7f44,Why is my account debited for SMS/email alerts?,Some accounts have nominal alert charges as per the schedule of charges. You can manage alert preferences in the app.
+ee3b74cc,How can I schedule future‑dated transfers or standing instructions?,"Go to Transfers > Schedule/Standing Instructions, set frequency and start date, and confirm via OTP."
+1cd948b6,What is the customer care number and email?,"You can reach us 24x7 at 1800‑XXXX‑XXX (toll‑free) and care@yourbank.com. For card loss, use the in‑app hotlisting option immediately."

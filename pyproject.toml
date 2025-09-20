@@ -1,0 +1,24 @@
+[project]
+name = "askme-faq-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=4.44.0",
+    "pandas>=2.2.2",
+    "numpy>=1.26.4",
+    "faiss-cpu>=1.8.0.post1",
+    "python-dotenv>=1.0.1",
+    "google-generativeai>=0.7.2",
+    "textblob>=0.18.0.post0",
+    "better-profanity>=0.7.0",
+    "loguru>=0.7.2",
+    "pyarrow>=21.0.0",
+    "fastparquet>=2024.11.0",
+    "rapidfuzz>=3.7.0",
+    "tqdm>=4.66.0",
+    "streamlit"
+
+
+]
